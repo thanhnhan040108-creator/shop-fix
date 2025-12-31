@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "id": "u_1767189898109_b7153e0bfd064",
+      "username": "nhan",
+      "password": "nhan",
+      "email": "thanhnhan040108@gmail.com",
+      "balance": 0,
+      "createdAt": 1767189898109
+    }
+  ],
+  "orders": [],
+  "topups": [],
+  "balance_logs": [],
+  "delete_logs": []
+}
